@@ -1,0 +1,12 @@
+{
+  "total": 9,
+  "passing": 9,
+  "spec_files": [
+    "tests/routing.spec.ts",
+    "tests/email-preview.spec.ts",
+    "tests/failure-retry.spec.ts",
+    "tests/driver-badge.spec.ts",
+    "tests/employee-not-found.spec.ts",
+    "tests/rules-page.spec.ts"
+  ]
+}

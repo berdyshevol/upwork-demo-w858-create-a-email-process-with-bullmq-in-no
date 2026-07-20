@@ -1,0 +1,10 @@
+{
+  "request": {
+    "subject": "Expense Request — {{employeeName}} — ${{amount}}",
+    "body": "Hi {{employeeName}},\n\nYour {{stepTitle}} submission for ${{amount}} has been logged in FormFlow.\n\nDescription: {{description}}\nDepartment: {{department}}\nRequest ID: {{jobId}}\n\nThis is an automated confirmation — no action is required unless you're contacted for approval.\n\n— FormFlow Mailer"
+  },
+  "approval": {
+    "subject": "Approval Needed — {{employeeName}}'s request — ${{amount}}",
+    "body": "Hi there,\n\n{{employeeName}} ({{department}}) has submitted a {{stepTitle}} request for ${{amount}}.\n\nDescription: {{description}}\nRequest ID: {{jobId}}\n\nPlease review and respond at your earliest convenience.\n\n— FormFlow Mailer"
+  }
+}

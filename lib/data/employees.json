@@ -1,0 +1,58 @@
+[
+  {
+    "id": "E-1000",
+    "name": "Marta Vance",
+    "email": "m.vance@formflow-demo.io",
+    "department": "Executive",
+    "managerId": null
+  },
+  {
+    "id": "E-1010",
+    "name": "Owen Baptiste",
+    "email": "o.baptiste@formflow-demo.io",
+    "department": "Engineering",
+    "managerId": "E-1000"
+  },
+  {
+    "id": "E-1011",
+    "name": "Renata Silva",
+    "email": "r.silva@formflow-demo.io",
+    "department": "Finance",
+    "managerId": "E-1000"
+  },
+  {
+    "id": "E-1042",
+    "name": "Elena Chen",
+    "email": "e.chen@formflow-demo.io",
+    "department": "Engineering",
+    "managerId": "E-1010"
+  },
+  {
+    "id": "E-1043",
+    "name": "Marcus Webb",
+    "email": "m.webb@formflow-demo.io",
+    "department": "Engineering",
+    "managerId": "E-1010"
+  },
+  {
+    "id": "E-1050",
+    "name": "Priya Nair",
+    "email": "p.nair@formflow-demo.io",
+    "department": "Finance",
+    "managerId": "E-1011"
+  },
+  {
+    "id": "E-1051",
+    "name": "Sam Ortiz",
+    "email": "s.ortiz@formflow-demo.io",
+    "department": "Finance",
+    "managerId": "E-1011"
+  },
+  {
+    "id": "E-1060",
+    "name": "Dana Kim",
+    "email": "d.kim@formflow-demo.io",
+    "department": "Sales",
+    "managerId": "E-1000"
+  }
+]

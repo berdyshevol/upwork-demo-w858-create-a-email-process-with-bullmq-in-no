@@ -1,0 +1,32 @@
+[
+  {
+    "id": "base-to-requester",
+    "description": "By default the confirmation goes to the employee who submitted the form.",
+    "when": { "field": "always", "op": "always", "value": true },
+    "then": { "action": "to", "target": "employee" }
+  },
+  {
+    "id": "approval-to-manager",
+    "description": "On the Approval step, the email is routed to the employee's manager instead of the employee.",
+    "when": { "field": "step", "op": "eq", "value": "approval" },
+    "then": { "action": "to", "target": "manager" }
+  },
+  {
+    "id": "no-manager-fallback-hr",
+    "description": "If an Approval step has no manager on file (e.g. the employee is at the top of the tree), fall back to HR.",
+    "when": { "field": "isApprovalWithoutManager", "op": "eq", "value": true },
+    "then": { "action": "to", "target": "hr@formflow-demo.io" }
+  },
+  {
+    "id": "high-amount-cc-finance",
+    "description": "Requests above $5,000 CC Finance for visibility.",
+    "when": { "field": "amount", "op": "gt", "value": 5000 },
+    "then": { "action": "cc", "target": "finance@formflow-demo.io" }
+  },
+  {
+    "id": "dept-engineering-cc-lead",
+    "description": "Engineering department requests CC the engineering lead.",
+    "when": { "field": "department", "op": "eq", "value": "Engineering" },
+    "then": { "action": "cc", "target": "eng-lead@formflow-demo.io" }
+  }
+]
